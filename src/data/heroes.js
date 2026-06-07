@@ -1,0 +1,167 @@
+export const heroes = [
+  {
+    id: 1,
+    name: "Solaris",
+    alias: "Clark Nova",
+    powers: ["Super Strength", "Flight", "Heat Vision", "Invulnerability"],
+    description: "The ultimate protector of Earth, blessed with incredible powers from a distant star. Solaris stands as the beacon of hope for humanity.",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=1200&h=500&fit=crop",
+    firstAppearance: "HeroVerse #1 (2020)",
+    affiliation: "Justice Legion",
+    status: "Active",
+    strength: 100,
+    speed: 95,
+    intelligence: 85,
+    durability: 100,
+    energy: 95,
+    fighting: 80,
+    color: "#00d4ff"
+  },
+  {
+    id: 2,
+    name: "NightShadow",
+    alias: "Bruce Dark",
+    powers: ["Genius Intellect", "Master Detective", "Martial Arts", "Advanced Tech"],
+    description: "A brilliant strategist who uses cutting-edge technology and unmatched detective skills to fight crime from the shadows.",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=1200&h=500&fit=crop",
+    firstAppearance: "Dark Knight Chronicles #27 (2019)",
+    affiliation: "Justice Legion",
+    status: "Active",
+    strength: 65,
+    speed: 60,
+    intelligence: 100,
+    durability: 70,
+    energy: 60,
+    fighting: 100,
+    color: "#8b5cf6"
+  },
+  {
+    id: 3,
+    name: "Iron Phoenix",
+    alias: "Tony Stark",
+    powers: ["Powered Armor", "Genius Intellect", "Flight", "Repulsors"],
+    description: "A visionary inventor who created the most advanced suits of armor, combining technology and heroism.",
+    image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&h=500&fit=crop",
+    firstAppearance: "Tech Heroes #39 (2018)",
+    affiliation: "Avengers Alliance",
+    status: "Active",
+    strength: 85,
+    speed: 80,
+    intelligence: 100,
+    durability: 90,
+    energy: 95,
+    fighting: 75,
+    color: "#f59e0b"
+  },
+  {
+    id: 4,
+    name: "Velocity",
+    alias: "Barry Quick",
+    powers: ["Super Speed", "Time Travel", "Speed Force", "Phasing"],
+    description: "The fastest being alive, capable of breaking through time and space itself using the mysterious Speed Force.",
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1558655146-d09347e92766?w=1200&h=500&fit=crop",
+    firstAppearance: "Speed Demon #1 (2017)",
+    affiliation: "Justice Legion",
+    status: "Active",
+    strength: 50,
+    speed: 100,
+    intelligence: 80,
+    durability: 60,
+    energy: 90,
+    fighting: 70,
+    color: "#ef4444"
+  },
+  {
+    id: 5,
+    name: "Thunderstrike",
+    alias: "Thor Odinson",
+    powers: ["Godly Strength", "Weather Control", "Mjolnir", "Lightning"],
+    description: "An Asgardian god wielding the mighty hammer Mjolnir, commanding the power of thunder and lightning.",
+    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=1200&h=500&fit=crop",
+    firstAppearance: "Norse Legends #83 (2016)",
+    affiliation: "Avengers Alliance",
+    status: "Active",
+    strength: 100,
+    speed: 75,
+    intelligence: 70,
+    durability: 95,
+    energy: 100,
+    fighting: 90,
+    color: "#10b981"
+  },
+  {
+    id: 6,
+    name: "Web Weaver",
+    alias: "Peter Parker",
+    powers: ["Spider Sense", "Wall Crawling", "Web Shooters", "Super Agility"],
+    description: "A young hero with spider-like abilities, protecting the city with wit, agility, and homemade web shooters.",
+    image: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=1200&h=500&fit=crop",
+    firstAppearance: "Amazing Tales #15 (2019)",
+    affiliation: "Independent",
+    status: "Active",
+    strength: 70,
+    speed: 85,
+    intelligence: 90,
+    durability: 65,
+    energy: 60,
+    fighting: 85,
+    color: "#ec4899"
+  },
+  {
+    id: 7,
+    name: "Mystique",
+    alias: "Diana Prince",
+    powers: ["Magic", "Illusions", "Teleportation", "Energy Blasts"],
+    description: "A master of the mystic arts, wielding ancient magic to protect reality from supernatural threats.",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1480796927426-f609979314bd?w=1200&h=500&fit=crop",
+    firstAppearance: "Mystic Realms #1 (2018)",
+    affiliation: "Defenders",
+    status: "Active",
+    strength: 55,
+    speed: 70,
+    intelligence: 95,
+    durability: 60,
+    energy: 100,
+    fighting: 75,
+    color: "#8b5cf6"
+  },
+  {
+    id: 8,
+    name: "Aqua Lord",
+    alias: "Arthur Curry",
+    powers: ["Underwater Breathing", "Super Strength", "Telepathy", "Trident"],
+    description: "The ruler of the seven seas, commanding ocean life and protecting both land and sea from threats.",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop",
+    banner: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&h=500&fit=crop",
+    firstAppearance: "Ocean Chronicles #1 (2017)",
+    affiliation: "Justice Legion",
+    status: "Active",
+    strength: 90,
+    speed: 75,
+    intelligence: 75,
+    durability: 85,
+    energy: 70,
+    fighting: 85,
+    color: "#0891b2"
+  }
+];
+
+export const getHeroById = (id) => {
+  return heroes.find(hero => hero.id === parseInt(id));
+};
+
+export const searchHeroes = (query) => {
+  const lowerQuery = query.toLowerCase();
+  return heroes.filter(hero => 
+    hero.name.toLowerCase().includes(lowerQuery) ||
+    hero.alias.toLowerCase().includes(lowerQuery) ||
+    hero.powers.some(power => power.toLowerCase().includes(lowerQuery))
+  );
+};
